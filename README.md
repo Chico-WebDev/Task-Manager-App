@@ -38,8 +38,7 @@ Application de **gestion de tâches collaborative** avec support du **temps rée
 
 ## 📂 Structure du projet
 
-```
----
+
 task-manager-app/
 │── frontend/              # Code client (React, TypeScript)
 │   ├── src/
